@@ -1,0 +1,3593 @@
+{
+  "meta": {
+    "generated_at": "2026-03-01T16:24:17.914Z",
+    "time_window": "Last 90 days, 22:00–04:00",
+    "weights": {
+      "chaos": 0.7,
+      "party": 0.15,
+      "recovery_bad": 0.15
+    }
+  },
+  "zips": [
+    {
+      "zip": "11433",
+      "tpi": 86.8,
+      "label": "Hydrate Now",
+      "components": {
+        "chaos": {
+          "raw_count": 594,
+          "score": 100,
+          "source": "real"
+        },
+        "party": {
+          "score": 70.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 41.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10002",
+      "tpi": 64.4,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 405,
+          "score": 68.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 70.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 41,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11385",
+      "tpi": 64.4,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 378,
+          "score": 63.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 80.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 51.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10032",
+      "tpi": 50.7,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 363,
+          "score": 61,
+          "source": "real"
+        },
+        "party": {
+          "score": 41.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 12.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11237",
+      "tpi": 60.8,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 332,
+          "score": 55.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 87,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 57.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11211",
+      "tpi": 57.7,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 328,
+          "score": 55.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 28.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 99.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11206",
+      "tpi": 46.9,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 301,
+          "score": 50.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 2.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 73.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10011",
+      "tpi": 42.4,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 277,
+          "score": 46.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 47.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 18.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10009",
+      "tpi": 45.6,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 269,
+          "score": 45.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 61,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 31.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10031",
+      "tpi": 49.4,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 257,
+          "score": 43.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 28.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 99.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11372",
+      "tpi": 40.5,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 250,
+          "score": 42,
+          "source": "real"
+        },
+        "party": {
+          "score": 51.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 22.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10034",
+      "tpi": 43.9,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 239,
+          "score": 40.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 67.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 38.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10012",
+      "tpi": 37.4,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 201,
+          "score": 33.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 60.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 31.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10027",
+      "tpi": 35.3,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 170,
+          "score": 28.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 15.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 86.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10003",
+      "tpi": 40.5,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 170,
+          "score": 28.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 83.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 54,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11103",
+      "tpi": 44.3,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 169,
+          "score": 28.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 96.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 67,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10029",
+      "tpi": 27.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 166,
+          "score": 27.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 41.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 12.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11221",
+      "tpi": 35.6,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 165,
+          "score": 27.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 18.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 89.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10030",
+      "tpi": 34.3,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 162,
+          "score": 27.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 15.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 86.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10040",
+      "tpi": 31.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 160,
+          "score": 26.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 5.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 76.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10452",
+      "tpi": 41.2,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 150,
+          "score": 25.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 93.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 64.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11238",
+      "tpi": 43,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 148,
+          "score": 24.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 100,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 70.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10458",
+      "tpi": 34.2,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 147,
+          "score": 24.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 71.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 42,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11354",
+      "tpi": 41.1,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 141,
+          "score": 23.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 96.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 67.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11226",
+      "tpi": 36.7,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 137,
+          "score": 22.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 83.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 54.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10026",
+      "tpi": 27.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 137,
+          "score": 22.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 2.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 73.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10014",
+      "tpi": 36.8,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 130,
+          "score": 21.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 86.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 57.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10033",
+      "tpi": 26.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 125,
+          "score": 20.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 54.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 25.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10013",
+      "tpi": 31.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 120,
+          "score": 20.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 73.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 44.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11236",
+      "tpi": 31.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 119,
+          "score": 19.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 74,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 44.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10460",
+      "tpi": 26.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 117,
+          "score": 19.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 57.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 28.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10453",
+      "tpi": 26.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 116,
+          "score": 19.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 6.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 77.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11209",
+      "tpi": 21.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 116,
+          "score": 19.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 41.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 12.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11249",
+      "tpi": 25.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 115,
+          "score": 19.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 3.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 74.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11207",
+      "tpi": 28.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 114,
+          "score": 19.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 15.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 86.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10016",
+      "tpi": 27.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 110,
+          "score": 18.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 12.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 83.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11225",
+      "tpi": 29,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 104,
+          "score": 17.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 70.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 41.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10457",
+      "tpi": 25,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 102,
+          "score": 17,
+          "source": "real"
+        },
+        "party": {
+          "score": 58.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 29,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11368",
+      "tpi": 19.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 101,
+          "score": 16.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 38.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 9.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11420",
+      "tpi": 19.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 100,
+          "score": 16.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 41.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 12.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10019",
+      "tpi": 22.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 100,
+          "score": 16.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 51.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 22.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11201",
+      "tpi": 18.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 99,
+          "score": 16.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 38,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 8.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11217",
+      "tpi": 23.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 97,
+          "score": 16.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 6.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 77.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11106",
+      "tpi": 17.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 94,
+          "score": 15.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 35.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 5.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11361",
+      "tpi": 21,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 94,
+          "score": 15.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 48.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 18.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10456",
+      "tpi": 20,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 93,
+          "score": 15.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 45.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 16,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10025",
+      "tpi": 33.3,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 92,
+          "score": 15.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 89.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 60.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11222",
+      "tpi": 15.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 90,
+          "score": 15,
+          "source": "real"
+        },
+        "party": {
+          "score": 31.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 2.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11216",
+      "tpi": 34,
+      "label": "Proceed Carefully",
+      "components": {
+        "chaos": {
+          "raw_count": 89,
+          "score": 14.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 93.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 64.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11235",
+      "tpi": 23.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 82,
+          "score": 13.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 61,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 31.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11105",
+      "tpi": 26.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 80,
+          "score": 13.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 22.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 92.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11377",
+      "tpi": 24.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 79,
+          "score": 13.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 16.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 87.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11208",
+      "tpi": 28.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 77,
+          "score": 12.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 28.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 99.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11229",
+      "tpi": 26.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 75,
+          "score": 12.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 22.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 93.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11375",
+      "tpi": 31.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 74,
+          "score": 12.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 90.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 61.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10036",
+      "tpi": 32.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 74,
+          "score": 12.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 93.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 64.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11232",
+      "tpi": 25.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 73,
+          "score": 12.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 22.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 92.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11101",
+      "tpi": 24.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 70,
+          "score": 11.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 70.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 41,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10462",
+      "tpi": 28.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 68,
+          "score": 11.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 83.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 54.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10024",
+      "tpi": 26.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 68,
+          "score": 11.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 76.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 47.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10128",
+      "tpi": 32.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 68,
+          "score": 11.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 96.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 67.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10038",
+      "tpi": 24.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 67,
+          "score": 11.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 19.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 90,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11215",
+      "tpi": 27.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 65,
+          "score": 10.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 80.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 51.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11212",
+      "tpi": 15.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 64,
+          "score": 10.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 41.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 12.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10004",
+      "tpi": 31.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 62,
+          "score": 10.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 96.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 67,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11230",
+      "tpi": 31.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 61,
+          "score": 10.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 96.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 67,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11223",
+      "tpi": 16.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 61,
+          "score": 10.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 44.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 15.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11220",
+      "tpi": 19.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 59,
+          "score": 9.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 5.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 76.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10001",
+      "tpi": 19.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 59,
+          "score": 9.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 57.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 28,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10459",
+      "tpi": 27.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 58,
+          "score": 9.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 84.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 54.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10023",
+      "tpi": 21.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 58,
+          "score": 9.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 63.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 34.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11233",
+      "tpi": 12.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 56,
+          "score": 9.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 35.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 5.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10468",
+      "tpi": 20.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 55,
+          "score": 9.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 61.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 32.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11203",
+      "tpi": 20.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 49,
+          "score": 8.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 63.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 34.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10028",
+      "tpi": 24.9,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 49,
+          "score": 8.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 28.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 99.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10463",
+      "tpi": 30.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 48,
+          "score": 7.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 96.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 67.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10454",
+      "tpi": 21.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 47,
+          "score": 7.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 19.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 90,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11213",
+      "tpi": 17.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 46,
+          "score": 7.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 54.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 25.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11205",
+      "tpi": 27.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 45,
+          "score": 7.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 89.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 60.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10451",
+      "tpi": 24.9,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 45,
+          "score": 7.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 80.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 51.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10465",
+      "tpi": 22.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 44,
+          "score": 7.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 22.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 93.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10472",
+      "tpi": 22.9,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 44,
+          "score": 7.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 74,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 44.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10065",
+      "tpi": 16,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 43,
+          "score": 7.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 51.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 22.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10005",
+      "tpi": 18.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 42,
+          "score": 6.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 9.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 80,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10307",
+      "tpi": 11.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 41,
+          "score": 6.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 38.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 9.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10021",
+      "tpi": 11.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 41,
+          "score": 6.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 38,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 8.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10466",
+      "tpi": 11,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 41,
+          "score": 6.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 35.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 6.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10461",
+      "tpi": 21.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 41,
+          "score": 6.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 70.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 41.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10010",
+      "tpi": 10.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 41,
+          "score": 6.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 34.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 5.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11210",
+      "tpi": 19.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 39,
+          "score": 6.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 15.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 86.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11419",
+      "tpi": 20.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 38,
+          "score": 6.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 67.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 38.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11102",
+      "tpi": 24.9,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 38,
+          "score": 6.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 83.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 54,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11418",
+      "tpi": 16.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 38,
+          "score": 6.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 54.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 25.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11214",
+      "tpi": 20.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 38,
+          "score": 6.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 67.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 38.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11218",
+      "tpi": 20.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 37,
+          "score": 6.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 19.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 90,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11231",
+      "tpi": 17.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 34,
+          "score": 5.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 9.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 80,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10075",
+      "tpi": 11.9,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 33,
+          "score": 5.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 41.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 12.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11435",
+      "tpi": 28.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 33,
+          "score": 5.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 96.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 67.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10039",
+      "tpi": 8.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 31,
+          "score": 5.1,
+          "source": "real"
+        },
+        "party": {
+          "score": 32.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10314",
+      "tpi": 26,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 30,
+          "score": 4.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 89.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 60.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11234",
+      "tpi": 13.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 30,
+          "score": 4.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 48.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 18.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10467",
+      "tpi": 13.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 30,
+          "score": 4.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 48.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 19.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11219",
+      "tpi": 8.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 30,
+          "score": 4.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 32.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10018",
+      "tpi": 10.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 29,
+          "score": 4.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 38.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 9.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11693",
+      "tpi": 13.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 28,
+          "score": 4.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 48.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 19.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11417",
+      "tpi": 11.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 28,
+          "score": 4.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 41.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 12.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11364",
+      "tpi": 24.9,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 28,
+          "score": 4.6,
+          "source": "real"
+        },
+        "party": {
+          "score": 87,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 57.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10022",
+      "tpi": 14,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 27,
+          "score": 4.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 51,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 21.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11355",
+      "tpi": 16.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 26,
+          "score": 4.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 9.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 80.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10305",
+      "tpi": 17.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 26,
+          "score": 4.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 12.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 83.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11378",
+      "tpi": 7.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 26,
+          "score": 4.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 29.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 0.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11691",
+      "tpi": 20,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 23,
+          "score": 3.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 22.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 93.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11373",
+      "tpi": 17.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 23,
+          "score": 3.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 64.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 35.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11374",
+      "tpi": 21.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 23,
+          "score": 3.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 77.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 48.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11204",
+      "tpi": 21.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 22,
+          "score": 3.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 76.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 47.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10455",
+      "tpi": 7.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 21,
+          "score": 3.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 32.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11434",
+      "tpi": 23.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 21,
+          "score": 3.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 83.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 54.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11369",
+      "tpi": 13.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 20,
+          "score": 3.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 51.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 22.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10474",
+      "tpi": 27.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 18,
+          "score": 2.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 100,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 70.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11224",
+      "tpi": 15,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 18,
+          "score": 2.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 57.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 28.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10035",
+      "tpi": 21.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 18,
+          "score": 2.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 80.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 51.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11428",
+      "tpi": 11.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 17,
+          "score": 2.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 45.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 16,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11109",
+      "tpi": 19.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 16,
+          "score": 2.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 74,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 44.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11412",
+      "tpi": 20.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 16,
+          "score": 2.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 76.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 47.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11432",
+      "tpi": 14.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 15,
+          "score": 2.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 57.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 28.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11692",
+      "tpi": 8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 15,
+          "score": 2.4,
+          "source": "real"
+        },
+        "party": {
+          "score": 35.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 6.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11423",
+      "tpi": 21.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 14,
+          "score": 2.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 80.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 51.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10473",
+      "tpi": 23.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 14,
+          "score": 2.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 87,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 57.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10017",
+      "tpi": 19.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 14,
+          "score": 2.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 25.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 96.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11357",
+      "tpi": 7.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 14,
+          "score": 2.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 35.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 6.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10301",
+      "tpi": 15.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 14,
+          "score": 2.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 60.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 31.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11413",
+      "tpi": 24,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 13,
+          "score": 2,
+          "source": "real"
+        },
+        "party": {
+          "score": 89.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 60.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11421",
+      "tpi": 13.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 13,
+          "score": 2,
+          "source": "real"
+        },
+        "party": {
+          "score": 54.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 25.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10306",
+      "tpi": 19.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 13,
+          "score": 2,
+          "source": "real"
+        },
+        "party": {
+          "score": 25.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 96.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11104",
+      "tpi": 14.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 13,
+          "score": 2,
+          "source": "real"
+        },
+        "party": {
+          "score": 9.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 80,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10464",
+      "tpi": 14.9,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 13,
+          "score": 2,
+          "source": "real"
+        },
+        "party": {
+          "score": 9.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 80.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10475",
+      "tpi": 15.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 12,
+          "score": 1.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 13,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 83.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10470",
+      "tpi": 11.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 12,
+          "score": 1.9,
+          "source": "real"
+        },
+        "party": {
+          "score": 48.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 18.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10469",
+      "tpi": 19.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 11,
+          "score": 1.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 74.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 45.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11415",
+      "tpi": 16.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 10,
+          "score": 1.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 15.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 86.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11358",
+      "tpi": 11.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 10,
+          "score": 1.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 48.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 19.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10302",
+      "tpi": 18.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 10,
+          "score": 1.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 73.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 44.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11356",
+      "tpi": 18.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 10,
+          "score": 1.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 22.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 93.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11379",
+      "tpi": 9.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 9,
+          "score": 1.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 42.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 13.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11370",
+      "tpi": 19.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 9,
+          "score": 1.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 25.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 96.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10303",
+      "tpi": 22.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 8,
+          "score": 1.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 86.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 57.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10312",
+      "tpi": 15.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 8,
+          "score": 1.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 63.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 34.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10308",
+      "tpi": 11.8,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 7,
+          "score": 1,
+          "source": "real"
+        },
+        "party": {
+          "score": 51.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 22.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11228",
+      "tpi": 14.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 7,
+          "score": 1,
+          "source": "real"
+        },
+        "party": {
+          "score": 9.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 80.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10006",
+      "tpi": 18,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 7,
+          "score": 1,
+          "source": "real"
+        },
+        "party": {
+          "score": 22.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 92.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10304",
+      "tpi": 26.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 7,
+          "score": 1,
+          "source": "real"
+        },
+        "party": {
+          "score": 99.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 70.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10310",
+      "tpi": 7.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 6,
+          "score": 0.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 38,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 8.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10471",
+      "tpi": 14.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 6,
+          "score": 0.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 61,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 31.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10037",
+      "tpi": 13.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 6,
+          "score": 0.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 6.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 77.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11436",
+      "tpi": 14.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 6,
+          "score": 0.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 9.6,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 80.4,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11367",
+      "tpi": 19,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 6,
+          "score": 0.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 25.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 96.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11694",
+      "tpi": 14.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 6,
+          "score": 0.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 61.5,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 32.3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11414",
+      "tpi": 12,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 6,
+          "score": 0.8,
+          "source": "real"
+        },
+        "party": {
+          "score": 2.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 73.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11426",
+      "tpi": 16.9,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 5,
+          "score": 0.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 19.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 90,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11365",
+      "tpi": 26.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 5,
+          "score": 0.7,
+          "source": "real"
+        },
+        "party": {
+          "score": 100,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 70.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10007",
+      "tpi": 6.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 4,
+          "score": 0.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 35.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 5.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10121",
+      "tpi": 12.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 4,
+          "score": 0.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 5.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 76.6,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10309",
+      "tpi": 15.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 4,
+          "score": 0.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 64.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 35.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11362",
+      "tpi": 14.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 4,
+          "score": 0.5,
+          "source": "real"
+        },
+        "party": {
+          "score": 61,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 31.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11422",
+      "tpi": 16,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 3,
+          "score": 0.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 67.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 38.1,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11363",
+      "tpi": 18,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 3,
+          "score": 0.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 74,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 44.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11427",
+      "tpi": 5.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 3,
+          "score": 0.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 32.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 3,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11416",
+      "tpi": 19.5,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 3,
+          "score": 0.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 28.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 99.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11239",
+      "tpi": 14.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 3,
+          "score": 0.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 13,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 83.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11004",
+      "tpi": 8.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 3,
+          "score": 0.3,
+          "source": "real"
+        },
+        "party": {
+          "score": 41.3,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 12.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11429",
+      "tpi": 13.2,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 2,
+          "score": 0.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 58.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 29,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10152",
+      "tpi": 22.7,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 2,
+          "score": 0.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 89.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 60.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11360",
+      "tpi": 6.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 2,
+          "score": 0.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 35.1,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 5.9,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "12345",
+      "tpi": 15.1,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 2,
+          "score": 0.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 64.4,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 35.2,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10280",
+      "tpi": 11.6,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 2,
+          "score": 0.2,
+          "source": "real"
+        },
+        "party": {
+          "score": 2.9,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 73.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10044",
+      "tpi": 12.9,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 1,
+          "score": 0,
+          "source": "real"
+        },
+        "party": {
+          "score": 57.7,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 28.5,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "11040",
+      "tpi": 10.9,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 1,
+          "score": 0,
+          "source": "real"
+        },
+        "party": {
+          "score": 51,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 21.8,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10282",
+      "tpi": 19.3,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 1,
+          "score": 0,
+          "source": "real"
+        },
+        "party": {
+          "score": 28.8,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 99.7,
+          "source": "mock"
+        }
+      }
+    },
+    {
+      "zip": "10119",
+      "tpi": 16.4,
+      "label": "Recoverable",
+      "components": {
+        "chaos": {
+          "raw_count": 1,
+          "score": 0,
+          "source": "real"
+        },
+        "party": {
+          "score": 19.2,
+          "source": "mock"
+        },
+        "recovery_bad": {
+          "score": 90,
+          "source": "mock"
+        }
+      }
+    }
+  ]
+}
