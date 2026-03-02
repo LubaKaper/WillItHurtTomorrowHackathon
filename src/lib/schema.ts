@@ -12,11 +12,13 @@ export const ZipEntrySchema = z.object({
     }),
     party: z.object({
       score: z.number().min(0).max(100),
-      source: z.literal("mock"),
+      // Widened: was z.literal("mock") — now real (SLA liquor license data)
+      source: z.enum(["real", "mock"]),
     }),
     recovery_bad: z.object({
       score: z.number().min(0).max(100),
-      source: z.literal("mock"),
+      // Widened: was z.literal("mock") — now mixed (hospital real + food mock)
+      source: z.enum(["real", "mock", "mixed"]),
     }),
   }),
 });

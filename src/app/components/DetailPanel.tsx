@@ -32,7 +32,7 @@ function ScoreBar({
 }: {
   label: string;
   score: number;
-  source: "real" | "mock";
+  source: "real" | "mock" | "mixed";
   barColor: string;
 }) {
   return (
@@ -134,8 +134,8 @@ export default function DetailPanel({ selected }: Props) {
           late-night noise complaints in last 90 days
         </p>
         <p className="text-gray-600 text-xs">
-          Currently using real NYC 311 late-night noise data. Party Pressure and
-          Recovery Badness are deterministic placeholders seeded by ZIP code.
+          Chaos: NYC 311 late-night noise · Party: NY SLA active liquor licenses ·
+          Recovery: NY DOH hospital/ER access + late-night food index.
         </p>
       </div>
     </div>

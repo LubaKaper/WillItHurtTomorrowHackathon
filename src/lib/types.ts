@@ -4,8 +4,10 @@ export interface ZipEntry {
   label: "Recoverable" | "Proceed Carefully" | "Hydrate Now";
   components: {
     chaos: { raw_count: number; score: number; source: "real" };
-    party: { score: number; source: "mock" };
-    recovery_bad: { score: number; source: "mock" };
+    // Widened: party is now real (SLA liquor license data)
+    party: { score: number; source: "real" | "mock" };
+    // Widened: recovery_bad is mixed (hospital real + late-night food mock)
+    recovery_bad: { score: number; source: "real" | "mock" | "mixed" };
   };
 }
 
